@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shoe Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Shoe Shop</h1>
+    </header>
+    <main>
+        <section class="product-list">
+            <div class="product">
+                <a href="product.html">
+                    <img src="images/shoe1.jpg" alt="Shoe 1">
+                    <h2>Running Shoe</h2>
+                    <p>$49.99</p>
+                </a>
+            </div>
+            <div class="product">
+                <a href="product.html">
+                    <img src="images/shoe2.jpg" alt="Shoe 2">
+                    <h2>Casual Sneaker</h2>
+                    <p>$59.99</p>
+                </a>
+            </div>
+            <div class="product">
+                <a href="product.html">
+                    <img src="images/shoe3.jpg" alt="Shoe 3">
+                    <h2>Sporty Trainer</h2>
+                    <p>$69.99</p>
+                </a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

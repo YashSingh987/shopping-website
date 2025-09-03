@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Shoe Details</h1>
+    </header>
+    <main>
+        <section class="product-detail">
+            <img src="images/shoe1.jpg" alt="Shoe 1" width="300">
+            <h2>Running Shoe</h2>
+            <p>Price: $49.99</p>
+            <p>Description: Comfortable and lightweight running shoe perfect for everyday workouts.</p>
+            <button>Add to Cart</button>
+        </section>
+    </main>
+</body>
+</html>
